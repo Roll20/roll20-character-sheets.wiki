@@ -24,7 +24,7 @@ Full details can be found on [Syncing a Fork](https://help.github.com/en/github/
 
 6. If you have conflicts from step 2 as part of a git pull, search for those in your text edit. Look for <<<<< and you'll find them. Use your best judgement to resolve these conflicts. 
 
-7. When the files are added (showing green text) and you've resolved any conflict then you are ready to commit. Do **git commit -m "uc-443 comment about the commit"** to add a commit with a comment. Then do **git push**. 
+7. When the files are added (showing green text) and you've resolved any conflict then you are ready to commit. Do **git commit -m "comment about the commit"** to add a commit with a comment. Then do **git push**. 
 
 ## Merging commits
 8. Go to GitHub and you'll see your branch from the steps above has been added.
