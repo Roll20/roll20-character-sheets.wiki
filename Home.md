@@ -1,5 +1,7 @@
 Welcome to the roll20-character-sheets wiki!
 
+Check the Roll20 Community Wiki for more details on **[Building Character Sheets](https://wiki.roll20.net/Building_Character_Sheets)**.
+
 # How to Sync Your Fork with Master
 
 The easiest way to keep your fork updated with master is using [Pull](https://wei.github.io/pull/) which is a GitHub app. Just add this app to your repository and it will do the work for you.
